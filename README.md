@@ -7,9 +7,8 @@ This repo contains my LC-3b microarchitecture simulator for UT ECE Lab 2 (`lc3bs
 ```
 .
 ├── lc3bsim2.c             # Simulator implementation
-├── lab2_sanity.asm        # One-file ISA test program (covers edge cases)
+├── lab2_sanity.asm        # No longer added, please create your own!
 ├── README.md              # You are here
-├── README_TESTING.md      # Step-by-step expected states for the sanity test
 └── .gitignore
 ```
 

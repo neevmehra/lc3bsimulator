@@ -1,7 +1,7 @@
 
 # LC-3b Simulator (Lab 2)
 
-This repo contains my LC-3b microarchitecture simulator for UT ECE Lab 2 (`lc3bsim2.c`), plus a comprehensive sanity test program (`lab2_sanity.asm`) and helper docs.
+This repo contains my LC-3b simulator for UT ECE Lab 2 (`lc3bsim2.c`), plus a comprehensive sanity test program (`lab2_sanity.asm`) and helper docs.
 
 ## Repo Layout
 ```
